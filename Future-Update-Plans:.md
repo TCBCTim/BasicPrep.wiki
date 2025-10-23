@@ -11,3 +11,8 @@
 
 - [ ] More GUI based deployment.
 - [ ] Better Progress Bar Reporting
+
+## Finally Added...
+### 10/23/25 (v0.6)
+- [ ] ... Closing settings menu after default app is set.
+- [ ] ...
